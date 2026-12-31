@@ -1,0 +1,20 @@
+{
+  "name": "My Gym – Trainings-Tracker",
+  "short_name": "My Gym",
+  "description": "Lokaler, offlinefähiger Trainings-Tracker für Krafttraining.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0f17",
+  "theme_color": "#0b0f17",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
